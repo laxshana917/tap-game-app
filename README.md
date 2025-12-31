@@ -13,8 +13,8 @@ It demonstrates fundamental programming concepts such as event handling, game lo
 - Lightweight and fast performance
 
 ## 🛠️ Technologies Used
-- Java / Kotlin (Android) or JavaScript (Web)
-- Android Studio (if mobile)
+- Flutter 
+- Android Studio 
 - Basic UI components and event handling
 
 ## ⚙️ Installation
